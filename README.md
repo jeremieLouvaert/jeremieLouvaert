@@ -6,13 +6,13 @@
 
 ## What I build
 
-14 open-source packs for [ComfyUI](https://github.com/comfyanonymous/ComfyUI), the node-based interface for AI image and video generation: 108 nodes in 12 packs, plus 2 frontend extensions. All of them are on the Comfy Registry and install from ComfyUI Manager.
+14 open-source packs for [ComfyUI](https://github.com/comfyanonymous/ComfyUI), the node-based interface for AI image and video generation: 109 nodes in 12 packs, plus 2 frontend extensions. All of them are on the Comfy Registry and install from ComfyUI Manager.
 
 | Pack | Nodes | What it does |
 |------|------:|--------------|
 | [ComfyUI-Darkroom](https://github.com/jeremieLouvaert/ComfyUI-Darkroom) | 59 | Colour grading, film emulation, RAW, scopes, CMYK print and LUT export |
 | [ComfyUI-Field](https://github.com/jeremieLouvaert/ComfyUI-Field) | 15 | Resolution-independent procedural masks for driving effects |
-| [ComfyUI-Schematic](https://github.com/jeremieLouvaert/ComfyUI-Schematic) | 4 | Technical data-art overlays, construction plates, Voronoi and topographic sheets |
+| [ComfyUI-Schematic](https://github.com/jeremieLouvaert/ComfyUI-Schematic) | 5 | Technical data-art overlays, construction plates, Voronoi and topographic sheets |
 | [ComfyUI-Gemini-Direct](https://github.com/jeremieLouvaert/ComfyUI-Gemini-Direct) | 6 | Gemini image and video generation on your own API key |
 | [ComfyUI-Gemini-Conversation-Canvas](https://github.com/jeremieLouvaert/ComfyUI-Gemini-Conversation-Canvas) | 5 | Multi-turn image editing as a saved Gemini conversation |
 | [ComfyUI-GPT-Image-Direct](https://github.com/jeremieLouvaert/ComfyUI-GPT-Image-Direct) | 1 | OpenAI GPT Image 2.6 on your own API key, with exact cost per run |
@@ -36,7 +36,7 @@ A colour grading and film emulation suite that runs locally, with no API cost. 5
 - Lens and optics (7 nodes), including long-exposure camera shake and water refraction through exact Snell's law.
 - RAW pipeline with rawpy/LibRaw and Adobe .dcp profiles, histogram and vectorscope, reference colour match, CMYK TIFF export with an embedded ICC profile, and halftone.
 - LUT export to .cube, colour space transforms (sRGB, ACEScg, ACEScct, Rec.2020, DCI-P3) and ACES/AgX tonemapping. Grade in ComfyUI, finish in Resolve or Photoshop.
-- Since 1.28.0, 24 nodes run their whole pipeline on the GPU, typically 15 to 80 times faster.
+- Since 1.30.0, 29 nodes run their whole pipeline on the GPU, typically 15 to 80 times faster.
 
 ## Procedural fields and data art
 
@@ -56,7 +56,7 @@ Technical data-art nodes.
 - Schematic Overlay: detection circles, tangent chains, crosshair frames and pixelation zones over a photo.
 - Schematic Construction: projective-geometry plates with ray pencils, concentric spheres and computed intersections.
 - Schematic Voronoi: the photo becomes the density field of a 12,000-cell tessellation.
-- Schematic Topographic: seeded procedural map sheets with contours, hachures, spot heights and marginalia.
+- Schematic Topographic & Topographic Style: seeded procedural map sheets with contours, hachures, spot heights, marginalia, and per-element opacity and line thickness overrides.
 
 ## Generation on your own API key
 
@@ -97,7 +97,7 @@ Stops paid API calls you don't need. The cost tracker keeps a persistent ledger 
 
 ### [ComfyUI-Prompt-Vault](https://github.com/jeremieLouvaert/ComfyUI-Prompt-Vault)
 
-Photographic prompts only: 21 curated templates and a builder with 101 components (27 camera and lens setups, 24 lighting setups, 18 film stocks, 15 moods), plus a favourites list that persists between sessions.
+Photographic prompts only: 21 curated templates and a builder with 101 components (27 camera and lens setups, 24 lighting setups, 18 film stocks, 15 moods, 10 compositions, 7 quality directives), plus a favourites list that persists between sessions.
 
 ### [comfyui-prompt-assembler](https://github.com/jeremieLouvaert/comfyui-prompt-assembler)
 

@@ -1,15 +1,15 @@
 # Jeremie Louvaert
 
-> Software developer, senior CG artist and photographer in Sint-Denijs, Belgium. Founder of AKURATE.STUDIO, the umbrella name for his creative tools. Builds 14 open-source custom node packs for ComfyUI (108 nodes in 12 packs, plus 2 frontend extensions), all published on the Comfy Registry.
+> Software developer, senior CG artist and photographer in Sint-Denijs, Belgium. Founder of AKURATE.STUDIO, the umbrella name for his creative tools. Builds 14 open-source custom node packs for ComfyUI (109 nodes in 12 packs, plus 2 frontend extensions), all published on the Comfy Registry.
 
 ## Image finishing
 
-- [ComfyUI-Darkroom](https://github.com/jeremieLouvaert/ComfyUI-Darkroom): Colour grading and film emulation suite, 59 nodes. 161 film stocks (111 colour, 50 B&W), 35 spectral negative-by-print LUTs, 102 lens profiles. Film Grain Pro (Newson et al. 2017), annular halation, RAW load with Adobe .dcp profiles, scopes, reference colour match, CMYK TIFF export with ICC, halftone, .cube LUT export, ACES and AgX tonemapping. Local, no API cost; 24 nodes run on the GPU.
+- [ComfyUI-Darkroom](https://github.com/jeremieLouvaert/ComfyUI-Darkroom): Colour grading and film emulation suite, 59 nodes. 161 film stocks (111 colour, 50 B&W), 35 spectral negative-by-print LUTs, 102 lens profiles. Film Grain Pro (Newson et al. 2017), annular halation, RAW load with Adobe .dcp profiles, scopes, reference colour match, CMYK TIFF export with ICC, halftone, .cube LUT export, ACES and AgX tonemapping. Local, no API cost; 29 nodes run on the GPU.
 
 ## Procedural fields and data art
 
 - [ComfyUI-Field](https://github.com/jeremieLouvaert/ComfyUI-Field): 15 nodes for resolution-independent procedural masks: Perlin, simplex, value and Worley noise, gradients, shapes, tiles, scatter, remap, morphology, warp, and masks derived from an image's edges or detail. Exact coverage control via a probability integral transform.
-- [ComfyUI-Schematic](https://github.com/jeremieLouvaert/ComfyUI-Schematic): 4 data-art nodes: annotation overlays, projective-geometry construction plates, density-driven Voronoi tessellations, procedural topographic map sheets.
+- [ComfyUI-Schematic](https://github.com/jeremieLouvaert/ComfyUI-Schematic): 5 data-art nodes: annotation overlays, projective-geometry construction plates, density-driven Voronoi tessellations, procedural topographic map sheets and companion style override node.
 
 ## Generation on your own API key
 
